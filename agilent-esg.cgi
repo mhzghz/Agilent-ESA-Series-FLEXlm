@@ -1,8 +1,10 @@
 #!/usr/bin/perl
 
-#Host ID: 9AA2A55F
-#Option: 100
-#License Key: 0BD0FA63E6C9
+## --> Agilent ESG-Series FLEXlm Crypt Generator, agilent-esg.main.cgi
+## --> Green Bay Professional Packet Radio, www.gbppr.net
+# Host ID: 9AA2A55F
+# Option: 100
+# License Key: 0BD0FA63E6C9
 
 use strict;
 use warnings;

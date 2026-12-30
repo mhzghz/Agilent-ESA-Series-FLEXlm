@@ -1,8 +1,10 @@
 #!/usr/bin/perl
 
-#Host ID: 1301531D
-#Option: 1DR
-#License Key: FB2A3EE02016
+## --> Agilent ESA-Series FLEXlm Crypt Generator, agilent-esa.main.cgi
+## --> Green Bay Professional Packet Radio, www.gbppr.net
+# Host ID: 1301531D
+# Option: 1DR
+# License Key: FB2A3EE02016
 
 use strict;
 use warnings;
@@ -57,12 +59,12 @@ my $workdir = tempdir('/tmp/agilent-esa-XXXXXX', CLEANUP => 1);
 chdir($workdir) or die "Cannot chdir to $workdir: $!";
 
 open(my $lic_out, '>', 'license.lic') or die "Cannot create license.lic: $!";
-print {$lic_out} "FEATURE $option TMOMID01 1.0 permanent uncounted 0123456789AB HOSTID=$hostid\n";
+  print {$lic_out} "FEATURE $option TMOMID01 1.0 permanent uncounted 0123456789AB HOSTID=$hostid\n";
 close $lic_out;
 
 # Serialize Wine execution to prevent WINEPREFIX races & CPU/RAM exhaustion
 open(my $lock_fh, '>', "$runtime_dir/wine.lock") or die "Cannot open lockfile: $!";
-flock($lock_fh, LOCK_EX) or die "Cannot lock: $!";
+  flock($lock_fh, LOCK_EX) or die "Cannot lock: $!";
 
 # Redirect Wine/Xvfb output to a temp log and enforce a 25-second timeout
 my $rc = do {

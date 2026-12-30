@@ -66,7 +66,7 @@ print <<EOF;
 
 <table border="2" cellpadding="10">
 <tr>
-<p><font color="red">Only Press <b>Submit</b> Once!</font><br>Press <b>Submit</b> to see an example.<br><i>It will take up to 30 seconds for program to complete.</i></p>
+<p><font color="red">Only Press <b>Submit</b> Once!</font><br>Press <b>Submit</b> to see an example.</p>
 <td bgcolor="#3240A8"><input type="submit" value="Submit"></td>
 <td bgcolor="#3240A8"><input type="reset" value="Clear"></td>
 </tr>

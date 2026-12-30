@@ -35,7 +35,7 @@ Save and then run: `sudo systemctl daemon-reload` and `sudo systemctl restart ap
 
 Be sure to check the `CGI-NOTES-README.txt` file for more information on setting up Wine/Apache user environment.
 
-It also requires the installation of the included 'lmcryptTMOMID01.exe' binary into '/usr/local/bin'.
+It also requires the installation of the included `lmcryptTMOMID01.exe` binary into `/usr/local/bin` (or equiv.).
 
 
 
